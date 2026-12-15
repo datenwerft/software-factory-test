@@ -13,6 +13,9 @@ class GreetingTests(unittest.TestCase):
     def test_whitespace_name_returns_generic_greeting(self):
         self.assertEqual(greet("   "), "Hello!")
 
+    def test_mixed_whitespace_name_returns_generic_greeting(self):
+        self.assertEqual(greet("\t \n"), "Hello!")
+
 
 if __name__ == "__main__":
     unittest.main()
